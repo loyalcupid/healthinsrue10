@@ -1,0 +1,7 @@
+{
+  "name": "MediGuard AI - Health & Insurance Analyzer",
+  "description": "An AI-powered application that analyzes your health checkup results and insurance reports to provide personalized health predictions and insurance coverage optimizations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
